@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小星星</title>
+    <style>
+        body { margin: 0; padding: 0; height: 100vh; }
+        #coze-chat { width: 100%; height: 100%; }
+    </style>
+</head>
+<body>
+    <div id="coze-chat"></div>
+
+    <!-- 先加载SDK，再执行初始化 -->
+    <script src="https://lf-cdn.coze.cn/obj/unpkg/coze-web-sdk@latest/dist/index.umd.js"></script>
+    <script>
+        // 等页面所有资源加载完成后再初始化SDK
+        window.onload = function() {
+            new CozeWebSDK.CozeWebSDK({
+                botId: "7633063962309345314",
+                token: "pat_kzO54IoUMbnOw1jRgo0RKISybewCeHpQr0kUfIBqHmAWNS1gOWLtcnYPC28udaOi", // 替换成你自己的Token
+                target: "#coze-chat",
+                title: "小星星",
+                baseURL: "https://api.coze.cn"
+            });
+        }
+    </script>
+</body>
+</html>
